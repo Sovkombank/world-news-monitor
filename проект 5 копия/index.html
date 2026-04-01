@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Insight | Global Monitor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <div class="logo">WORLD<span>INSIGHT</span></div>
+            <nav>
+                <button onclick="fetchNews('Trump')">Трамп</button>
+                <button onclick="fetchNews('War')">Конфликты</button>
+                <button onclick="fetchNews('Politics')">Политика</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="loader" class="loader">Сбор данных из мировых агентств...</div>
+        <div id="news-grid" class="news-grid"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

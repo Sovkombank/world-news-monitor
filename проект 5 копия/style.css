@@ -1,0 +1,75 @@
+:root {
+    --bg: #0f1113;
+    --card-bg: #1a1d21;
+    --accent: #e50914; /* Красный для срочных новостей */
+    --text: #ffffff;
+    --text-dim: #a0a0a0;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+header {
+    background: rgba(15, 17, 19, 0.95);
+    border-bottom: 1px solid #333;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-weight: 700; font-size: 1.5rem; letter-spacing: 1px; }
+.logo span { color: var(--accent); }
+
+nav button {
+    background: none; border: 1px solid #444; color: white;
+    padding: 8px 15px; border-radius: 20px; cursor: pointer;
+    transition: 0.3s; margin-left: 10px;
+}
+
+nav button:hover { background: var(--accent); border-color: var(--accent); }
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 40px 0;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    border: 1px solid #2a2d32;
+}
+
+.card:hover { transform: translateY(-5px); border-color: var(--accent); }
+
+.card-img {
+    width: 100%; height: 200px;
+    object-fit: cover;
+    filter: grayscale(30%);
+}
+
+.card-content { padding: 20px; }
+.card-tag {
+    color: var(--accent);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.card h3 { margin: 0 0 10px 0; font-size: 1.25rem; line-height: 1.4; }
+.card p { color: var(--text-dim); font-size: 0.9rem; line-height: 1.6; }
+
+.loader { text-align: center; padding: 100px; font-size: 1.2rem; color: var(--text-dim); }
